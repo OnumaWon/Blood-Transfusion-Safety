@@ -1,0 +1,8 @@
+{
+  "name": "HemoGuard Analytics - Blood Transfusion Safety Dashboard",
+  "description": "An advanced medical dashboard for monitoring blood transfusion safety indicators, featuring AI-powered trend analysis, Excel data integration, and professional visualizations.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
