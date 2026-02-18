@@ -13,6 +13,12 @@ export interface HistoricalValue {
   percentage?: number;
 }
 
+export interface MonthlyObservation {
+  failingDepartments?: string;
+  remarks?: string;
+  lastUpdated?: string;
+}
+
 export interface KPIIndicator {
   id: number;
   name: string;
@@ -24,6 +30,8 @@ export interface KPIIndicator {
   data: MonthlyData[];
   totalAverage: number;
   historical?: Record<number, HistoricalValue>;
+  // Map of observations keyed by month string (e.g., "Jan 25")
+  observations?: Record<string, MonthlyObservation>;
 }
 
 export interface DashboardData {
