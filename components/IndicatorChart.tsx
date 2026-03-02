@@ -84,7 +84,7 @@ const IndicatorChart: React.FC<Props> = ({ indicator }) => {
             strokeDasharray="5 5"
             label={{ 
               position: 'insideBottomRight', 
-              value: `Target: ${indicator.threshold}%`, 
+              value: `Target: ${indicator.threshold}${isPercentage ? '%' : ''}`, 
               fill: '#94a3b8', 
               fontSize: 10,
               fontWeight: 'bold',
